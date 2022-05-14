@@ -7,5 +7,9 @@ Here's every mod I made so far, feel free to use them (or not) **but if you do i
 - [Fast Bunny Hood](https://github.com/Yanis42/oot/tree/mod_fast_bunny_hood): It's doing the same thing randomizer does for fast bunny hood, thanks to Ticamus for providing me the code
 - [It's a trap!](https://github.com/Yanis42/oot/tree/mod_trap_item): This mod adds fake collectibles, there's a lot of possibilities to trap the player, you can make a simple explosion, or you can spawn an Iron Knuckle (check the enums in the .h for more examples)
 - [Custom GI Item](https://github.com/Yanis42/oot/tree/gi_test): This is a mod I made for [Zelkys](https://twitch.tv/Zelkys) a while ago, it adds a custom GI item with a custom model (made off of the POGGERS emote), I just put it here for documentation/example
+- [Compression](https://github.com/Yanis42/oot/tree/compression): This mod adds z64compress to compress the rom made with the decomp project
+- [Link Objects](https://github.com/Yanis42/oot/tree/link_objects): This mod enables adult items as child and child items as adult
 
 I have more mods but here's the main ones, the other ones are for projects, thanks for reading!
+
+PS: Note that some mods aren't updated to the latest master commit, use at your own risk (or DM me/make a PR so I can update it)
