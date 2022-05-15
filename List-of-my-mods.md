@@ -9,6 +9,7 @@ Here's every mod I made so far, feel free to use them (or not) **but if you do i
 - [Custom GI Item](https://github.com/Yanis42/oot/tree/gi_test): This is a mod I made for [Zelkys](https://twitch.tv/Zelkys) a while ago, it adds a custom GI item with a custom model (made off of the POGGERS emote), I just put it here for documentation/example
 - [Compression](https://github.com/Yanis42/oot/tree/compression): This mod adds z64compress to compress the rom made with the decomp project
 - [Link Objects](https://github.com/Yanis42/oot/tree/link_objects): This mod enables adult items as child and child items as adult
+- [Glitch Fixes](https://github.com/Yanis42/oot/tree/mod_glitch_fix): Patching annoying glitchs only, like the deku nut upgrade softlock with poacher's saw (and SRM MiniK)
 
 I have more mods but here's the main ones, the other ones are for projects, thanks for reading!
 
