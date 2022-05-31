@@ -8,7 +8,7 @@ Here's every mod I made so far, feel free to use them (or not) **but if you do i
 - [It's a trap!](https://github.com/Yanis42/oot/tree/mod_trap_item): This mod adds fake collectibles, there's a lot of possibilities to trap the player, you can make a simple explosion, or you can spawn an Iron Knuckle (check the enums in the .h for more examples)
 - [Custom GI Item](https://github.com/Yanis42/oot/tree/gi_test): This is a mod I made for [Zelkys](https://twitch.tv/Zelkys) a while ago, it adds a custom GI item with a custom model (made off of the POGGERS emote), I just put it here for documentation/example
 - [Compression](https://github.com/Yanis42/oot/tree/compression): This mod adds z64compress to compress the rom made with the decomp project
-- [Link Objects](https://github.com/Yanis42/oot/tree/link_objects): This mod enables adult items as child and child items as adult
+- [Link Objects](https://github.com/Yanis42/oot/tree/mod_link_objects): This mod enables adult items as child and child items as adult
 - [Glitch Fixes](https://github.com/Yanis42/oot/tree/mod_glitch_fix): Patching annoying glitchs only, like the deku nut upgrade softlock with poacher's saw (and SRM MiniK)
 - [Tree/Bush/Rock Spawner](https://github.com/Yanis42/oot/tree/mod_tree_bush_rock_spawner): a mod for lazy people like me who don't want to spend hours placing actors
 
